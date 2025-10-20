@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/cv-yves/static/css/main.73bed239.css",
+    "main.js": "/cv-yves/static/js/main.8aece2a4.js",
+    "static/media/profil.png": "/cv-yves/static/media/profil.9a921a1d35f8155aae0a.png",
+    "index.html": "/cv-yves/index.html",
+    "main.73bed239.css.map": "/cv-yves/static/css/main.73bed239.css.map",
+    "main.8aece2a4.js.map": "/cv-yves/static/js/main.8aece2a4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.73bed239.css",
+    "static/js/main.8aece2a4.js"
+  ]
+}
